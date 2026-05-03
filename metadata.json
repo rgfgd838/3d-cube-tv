@@ -1,0 +1,6 @@
+{
+  "name": "Pure WebGL Cube",
+  "description": "A 3D spinning cube created with pure WebGL and matrix math, with no external libraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
